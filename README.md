@@ -14,7 +14,7 @@ estimates and intervals for the information `I(X;Y)` the feature carries.
 <!-- public -->
 The methods and their theory are in the paper *When is simple target encoding optimal? Moment
 exactness for sparse categorical features, and the limits of estimating their information*
-(Damián G. Hernández, 2026; see [Citation](#citation)). `experiments/` reproduces every table and
+(Damián G. Hernández, 2026, [arXiv:2611.37578](https://arxiv.org/abs/2611.37578); see [Citation](#citation)). `experiments/` reproduces every table and
 figure in it.
 <!-- /public -->
 
@@ -173,7 +173,9 @@ If you use mitarget, please cite the paper:
             features, and the limits of estimating their information},
   author = {Hern{\'a}ndez, Dami{\'a}n G.},
   year   = {2026},
-  note   = {Preprint}
+  eprint = {2611.37578},
+  archivePrefix = {arXiv},
+  url    = {https://arxiv.org/abs/2611.37578}
 }
 ```
 
